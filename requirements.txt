@@ -1,0 +1,18 @@
+# 手與物體相對位置偵測 API 依賴套件
+
+# Web 框架
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# 電腦視覺與深度學習
+ultralytics>=8.1.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+pillow>=10.0.0
+
+# 手部偵測
+mediapipe>=0.10.0
+
+# 資料驗證
+pydantic>=2.0.0
